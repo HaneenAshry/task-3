@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* الحاوية للـ P و T */
+.letters {
+    display: flex;
+    align-items: center;
+    padding: 90px;
+    border-radius: 15px;
+    background-color: #fff;
+    box-shadow: 0 0 20px rgba(93, 173, 226, 0.4); /* تأثير الإضاءة فقط على P و T */
+}
+
+/* ====== P ====== */
+.p {
+    position: relative;
+    width: 140px;
+    height: 200px;
+    border-left: 20px solid #5DADE2;
+    border-radius: 10px;
+}
+
+.p::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 3px;
+    width: 115px;
+    height: 120px;
+    border: 20px solid #5DADE2;
+    border-left: none;
+    border-radius: 0 100px 100px 0;
+}
+
+/* ====== O ====== */
+.o {
+    position: absolute; /* نتركه فوق كل شيء */
+    top: 45%;
+    left: 160px;
+    transform: translate(-50%, -50%);
+    font-size: 90px;
+    font-weight: 700;
+    color: #5DADE2;
+    z-index: 2; /* أعلى من البوكشادو */
+}
+
+/* ====== T ====== */
+.t {
+    position: relative;
+    margin-left: 30px;
+    width: 25px;
+    height: 200px;
+    background-color: #5DADE2;
+    border-radius: 0 0 100px 10px;
+}
+
+.t::before {
+    content: "";
+    position: absolute;
+    top: -24px;
+    left: -80px;
+    width: 180px;
+    height: 20px;
+    background-color: #5DADE2;
+    border-radius: 10px;
+}
+
